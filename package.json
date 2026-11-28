@@ -48,5 +48,6 @@
   "bin": {
     "eject": "./bin-entry.js",
     "ejectjs": "./bin-entry.js"
-  }
+  },
+  "packageManager": "pnpm@10.7.1"
 }
